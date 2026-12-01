@@ -1,0 +1,68 @@
+@font-face {
+  font-family: "Bolden Display";
+  src: url("/assets/fonts/BoldenDisplay.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Apfel Grotezk";
+  src: url("/assets/fonts/ApfelGrotezk-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Apfel Grotezk";
+  src: url("/assets/fonts/ApfelGrotezk-Mittel.woff2") format("woff2");
+  font-weight: 500 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Dame Master Hub "sunset" theme (violet night, pink accent, purple > pink > orange gradient on brand surfaces).
+   The hub keeps it whatever finish is picked; the finish only skins the plug-ins. */
+:root {
+  --void: #110a18;
+  --panel: #191122;
+  --panel-hi: #21172c;
+  --panel-2: #150e1d;
+  --well: #0a0610;
+  --side: #0c0712;
+  --edge: #2c2136;
+  --edge-hi: #3e2f4c;
+  --ink: #f2ecf5;
+  --dim: #ac9fb7;
+  --faint: #91849e;
+  --accent: #ff6fb5;
+  --accent-lo: #7a5cff;
+  --accent-tint: rgba(255, 111, 181, 0.14);
+  --accent-border: rgba(255, 111, 181, 0.36);
+  --on-accent: #22061a;
+  --ok: #3fd0c2;
+  --ok-tint: rgba(63, 208, 194, 0.12);
+  --ok-border: rgba(63, 208, 194, 0.32);
+  --warn: #f5c04a;
+  --warn-tint: rgba(245, 192, 74, 0.14);
+  --warn-border: rgba(245, 192, 74, 0.34);
+  --danger: #ff8a5c;
+  --danger-tint: rgba(255, 138, 92, 0.14);
+  --danger-border: rgba(255, 138, 92, 0.34);
+  --sheen: rgba(122, 92, 255, 0.12);
+  --sunset: linear-gradient(100deg, #7a5cff 0%, #ff5fa2 55%, #ffa24d 100%);
+  --side-glow: linear-gradient(180deg, rgba(75, 59, 208, 0.16) 0%, rgba(150, 24, 122, 0.1) 55%, rgba(255, 140, 70, 0.08) 100%);
+}
+
+:root {
+  --font-display: "Bolden Display", "DIN Condensed", sans-serif;
+  --font-ui: "Apfel Grotezk", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, monospace;
+  --sidebar-w: 232px;
+  --topbar-h: 72px;
+  --radius-card: 12px;
+  --radius-btn: 8px;
+  --radius-chip: 5px;
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+}
